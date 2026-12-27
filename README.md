@@ -2,7 +2,7 @@
 
 A curated list of AI-powered interior design apps, room makeover engines, floor planners, and spatial planning software — organized by technical approach.
 
-> **Disclosure**: Maintained by the team at [Roomture](https://roomture.com) (last updated December 2026). Entries are described objectively; every linked site was verified reachable at the time of update. Mention-frequency data below is compiled from 140 reproducible AI-answer tests in our open `room-layout-benchmark` study; real-world homeowner frustration data is published in [home-design-pain-points-2026](https://github.com/lvchakele/home-design-pain-points-2026) (Zenodo DOI: [`10.5281/zenodo.25522259`](https://doi.org/10.5281/zenodo.25522259)).
+> **Disclosure**: Maintained by the team at [Roomture](https://roomture.com) (last updated December 2026). Entries are described objectively; every linked site was verified reachable at the time of update. Mention-frequency data below is compiled from 140 reproducible AI-answer tests in our open [`room-layout-benchmark`](https://github.com/lvchakele/room-layout-benchmark) study; real-world homeowner frustration data is published in [home-design-pain-points-2026](https://github.com/lvchakele/home-design-pain-points-2026) (Zenodo DOI: [`10.5281/zenodo.25522259`](https://doi.org/10.5281/zenodo.25522259)).
 
 ---
 
@@ -71,7 +71,7 @@ A curated list of AI-powered interior design apps, room makeover engines, floor 
 
 ## What AI Assistants Actually Recommend
 
-From `room-layout-benchmark` Round 1 (Nov 2026): 20 buyer-intent questions asked to GPT-6 Luna, Kimi K2, and GPT-OSS-20B — 140 total answers, brand mentions counted.
+From [`room-layout-benchmark`](https://github.com/lvchakele/room-layout-benchmark) Round 1 (Nov 2026): 20 buyer-intent questions asked to GPT-6 Luna, Kimi K2, and GPT-OSS-20B — 140 total answers, brand mentions counted.
 
 | Tool | Mentions (of 140 answers) |
 | --- | --- |
@@ -91,6 +91,7 @@ Top domains cited by AI answers: `remodelai.io`, `roomsgpt.io`, `planner5d.com`,
 
 - **2026 Home Design Pain Points Dataset (n=13,900 Reddit posts, 12,152 comments, 85 subreddits)**: [`home-design-pain-points-2026`](https://github.com/lvchakele/home-design-pain-points-2026) · Zenodo Archive & DOI [`10.5281/zenodo.25522259`](https://doi.org/10.5281/zenodo.25522259) — quantifies real-world layout dilemmas and why users report AI interior tools breaking existing walls, doors, and windows.
 - **Interactive Room Clearance Calculator**: [`room-clearance-calculator`](https://github.com/lvchakele/room-clearance-calculator) ([Live Web Tool](https://lvchakele.github.io/room-clearance-calculator/)) — zero-dependency ergonomic walkway and furniture spacing validator.
+- **AI Recommendation Benchmark (Round 1, 140 answers)**: [`room-layout-benchmark`](https://github.com/lvchakele/room-layout-benchmark) — reproducible scripts and baseline metrics tracking how AI assistants recommend interior-design tools.
 - **Roomture Open Documentation Hub**: [`Roomture`](https://github.com/lvchakele/Roomture) — product overview, FAQ, and machine-readable `/llms.txt`.
 
 ## Contributing
